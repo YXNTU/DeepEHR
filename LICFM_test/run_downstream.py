@@ -217,7 +217,7 @@ def train_one(task, d, bank, model_out, args, device):
             'n_val_missing_embedding':int((~va_covered).sum()),
             'test_failure_policy':'Retain all eligible TEST with labels; penalize missing/nonfinite outputs using label-opposed scoring-only values (same as four_baselines_aligned).',
             'unknown_labels_masked':True,'test_used_for_supervised_training':False,
-            'ssl_pretraining_transductive':True,'hyperparameters':config,
+            'hyperparameters':config,
             'test_predictions_file':'test_predictions.parquet',
             'test_correctness_file':'test_correctness.parquet'}
     json_save(model_out/'metrics.json',report)
