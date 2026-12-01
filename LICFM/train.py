@@ -62,7 +62,7 @@ def args_parser():
     p.add_argument('--max-shards',type=int,default=0)
     p.add_argument('--max-samples',type=int,default=0,help='Max eligible TRAIN stays per epoch after query sampling')
     p.add_argument('--allow-data-limits-change',action='store_true')
-    p.add_argument('--pretrain-split',choices=['all','train'],default='all',help='all = original train+test (transductive SSL); train = strict inductive')
+    p.add_argument('--pretrain-split',choices=['all','train'],default='train',help='all = transductive; train = inductive')
     p.add_argument('--val-fraction',type=float,default=.02,help='Patient-level SSL validation holdout, independent of EHR train/test')
     p.add_argument('--val-max-samples',type=int,default=1024,help='0 = all held-out eligible patients')
     p.add_argument('--val-every',type=int,default=1)
