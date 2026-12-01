@@ -56,42 +56,17 @@ LICFM/
 └── LICFM/
 ```
 
-The baseline normalization file is an additional dependency; it might live in a sibling `baseline/cache/normalization/` directory. If it does not, use an explicit `--stats` argument pointing to your verified file.
-
-**Time:** the HarmoICU final input contains only `0 <= HOURS < 48`, which is the correct source for conversion. Do **not** convert `HarmoICU/Stage2data/INPUT` (which may extend to 168 hours).
-
 ## 2. Install Python dependencies
-
-The commands below use a **Linux terminal**, consistent with `start_pretrain.sh`. The Python commands also work in a correctly configured Windows Python environment, but the `.sh` launchers require Bash.
-
-```bash
-# From the repository root
-cd LICFM/LICFM
-
-# Create an environment (example; a pre-existing CUDA environment is also fine)
-conda create -n licfm python=3.11 -y
-conda activate licfm
-
-# Install a PyTorch build compatible with your GPU/driver first;
-# see the official PyTorch installation selector for your platform.
-python -m pip install numpy pandas pyarrow tqdm
-
-# Confirm packages import. The encoder and training need PyTorch.
-python -c "import torch,numpy,pandas,pyarrow,tqdm; print('OK',torch.__version__, 'CUDA:', torch.cuda.is_available())"
-```
-
-This repository intentionally does not pin a universal CUDA-specific PyTorch wheel. The installed version must support the code's `torch.amp.GradScaler('cuda', ...)` usage. Choose the matching PyTorch build for your system.
 
 ## 3. Convert HarmoICU data into model-ready LICFM input
 
-`build_licfm_dataset.py` produces a compact **one row per ICU stay** representation with two precomputed views:
+`build_licfm_dataset.py` produces a compact one row per ICU stay representation with two precomputed views:
 
-- **Variable-first:** `var_ids`, `var_ptr`, `v_id`, `v_time`, `v_value` group every event by its clinical EVENT_ID.
-- **Time-first:** `patch_hour`, `patch_ptr`, and `patch_event_idx` reference the same events by their **actual 0–47 hour bins**; empty hours are omitted.
+- **type-time branch:** `var_ids`, `var_ptr`, `v_id`, `v_time`, `v_value` group every event by its clinical EVENT_ID.
+- **time-type branch:** `patch_hour`, `patch_ptr`, and `patch_event_idx` reference the same events by their **actual 0–47 hour bins**; empty hours are omitted.
 
-The converter saves the original study partition (`split=0` for train, `split=1` for test) as metadata, not as a prediction target. It uses baseline robust normalisation: value clipping, median/scale standardization, and a `-4` missing-value sentinel outside the normal `[-3,3]` range. MED/CONT receive the converter's signed-log transform. Do not normalize the stored `v_value` again in model training.
 
-Run a **read-only precheck first** (replace the path to the actual normalization file):
+Run a read-only precheck first (replace the path to the actual normalization file):
 
 ```bash
 python build_licfm_dataset.py \
@@ -103,7 +78,7 @@ python build_licfm_dataset.py \
   --check-only
 ```
 
-The expected message starts with `[CHECK OK]`. If successful, construct the model input using the **same paths**:
+The expected message starts with `[CHECK OK]`. If successful, construct the model input using the same paths:
 
 ```bash
 python build_licfm_dataset.py \
@@ -120,13 +95,9 @@ Expected outputs:
 LICFM/dataset/
 ├── data/part-*.parquet
 ├── event_types.csv
-├── type_embeddings.npy      # 227 x 768, includes event ID 0 as PAD
+├── type_embeddings.npy     
 └── manifest.json
 ```
-
-With the default `--input-per-part 16` and 1,024 HarmoICU input shards, the converter plans **64 output Parquet files**, not 1,024. The total number of ICU stays should match the final HarmoICU dataset if no new filtering rules are introduced. Historical build: **420,830 stays**, 226 event types. Counts must be verified against your actual generated manifest rather than treated as guaranteed.
-
-Rebuilding requires `--overwrite`. Be careful: this replaces the model input. Do not delete the verified `HarmoICU/dataset` source.
 
 ## 4. Run local tests before launching a GPU job
 
@@ -143,9 +114,9 @@ python test_model.py
 python train.py --smoke-test --device cpu
 ```
 
-These tests check code behavior, **not** complete scientific validity or performance on your specific ICU datasets. The smoke test writes a small artifact under the default output directory; it is not a pretrained model.
+These tests check code behavior. The smoke test writes a small artifact under the default output directory; it is not a pretrained model.
 
-Check real-data reading and training in an **isolated pilot run**:
+Check real-data reading and training in an isolated pilot run:
 
 ```bash
 python train.py \
@@ -156,31 +127,18 @@ python train.py \
   --batch-size 4 --num-workers 0
 ```
 
-Do **not** use the pilot checkpoint for the reported final model. The restricted-shard/sample configuration differs from full-scale training.
-
 ## 5. Understand the current pretraining method
 
-The encoder is a two-view, hierarchical attention architecture:
+1. **type-time:** aggregate repeated events within each EVENT_ID, then aggregate variables.
+2. **time-type:** aggregate events within each observed hour, then aggregate nonempty hour patches.
+3. Four independent groups of learnable queries (four queries per group by default); three attention layers at each of the four stages; `d_model=192` and final patient embedding dimension 768.
 
-1. **Variable-first:** aggregate repeated events within each EVENT_ID, then aggregate variables.
-2. **Time-first:** aggregate events within each observed hour, then aggregate nonempty hour patches.
-3. Four independent groups of learnable queries (four queries per group by default); three attention layers at each of the four stages; `d_model=192` and final patient embedding dimension **768**.
-4. Adapted Dual-Calendar RoPE/time features encode elapsed time where appropriate. Queries are not assigned invented timestamps.
 
-**Current objective (as implemented in `train.py` and `forecasting.py`):** sample a historical cutoff within the first 48 hours, encode only events before it, select future observation-value queries, and train a 3-component Gaussian mixture density head using clipping-aware negative log-likelihood and Type/patient-balanced reduction. The code also provides a held-out SSL validation subset and a cosine schedule with warmup.
+## 6. Start a full training run 
 
-This is **not** the old VICReg objective described by the archived README. For a publication, method text and archived checkpoints must match the exact trainer used to produce the results.
-
-**Input policy:** static fields may exist in the generated Parquet rows, but the encoder's streaming loader currently uses only dynamic event arrays and metadata. Static AGE/GENDER/ICU_TYPE are not currently fused into the encoder by these files.
-
-## 6. Start a full training run (Linux GPU)
-
-Simplest route: use the provided launcher (it starts training using `nohup`):
+Simplest route: use the provided launcher:
 
 ```bash
-cd LICFM/LICFM
-conda activate licfm
-
 # 1 epoch per invocation, planned 100-epoch cosine schedule
 RUN_EPOCHS=1 CUDA_VISIBLE_DEVICES=0 bash start_pretrain.sh
 ```
@@ -211,8 +169,6 @@ python train.py \
   --lr-schedule cosine --lr-warmup-epochs 5 --min-lr-ratio 0.1
 ```
 
-**Do not mix configurations in the same output folder.** For an intentional restart, create a new `--output-dir` or use the explicitly supported `--fresh` option only after confirming old artifacts are archived as expected.
-
 ## 7. Watch progress and resume safely
 
 ```bash
@@ -233,7 +189,7 @@ ps -p "$(cat runs/foundation_forecasting/pretrain.pid)" -o pid,etime,stat,cmd
 
 On the first run, the trainer writes configuration JSON files, per-epoch metrics, and optimizer/scaler states into the checkpoint. On subsequent matching runs, it resumes from `checkpoint_last.pt`. An epoch is the latest saved recovery boundary; an interrupt between checkpoints may lose the unfinished epoch.
 
-To diagnose an error, read the **end** of `pretrain_console.log` and `train.log`. A PID file alone does not prove a process is still running.
+To diagnose an error, read the end of `pretrain_console.log` and `train.log`. A PID file alone does not prove a process is still running.
 
 ## 8. Evaluate the pretrained forecasting model
 
@@ -246,11 +202,9 @@ python evaluate.py \
   --device cuda --batch-size 64
 ```
 
-This evaluates held-out **self-supervised forecasting** (e.g. negative log-likelihood, point-error metrics). It does **not** run the supervised clinical downstream benchmark; that belongs to `LICFM_test/`.
+This evaluates held-out self-supervised forecasting (e.g. negative log-likelihood, point-error metrics). It does not run the supervised clinical downstream benchmark; that belongs to `LICFM_test/`.
 
 ## 9. Export patient embeddings
-
-The exporter loads only the trained **encoder** for a full-stay forward pass (no GMM head). The main output is 768-dimensional patient vectors, with an explicit ID-to-row mapping:
 
 ```bash
 # Direct command, in the foreground
@@ -281,21 +235,6 @@ runs/foundation_forecasting/embeddings/
 └── manifest.json
 ```
 
-Read correctly by row index:
-
-```python
-import numpy as np
-import pyarrow.parquet as pq
-E = np.load('runs/foundation_forecasting/embeddings/train_embeddings.npy', mmap_mode='r')
-I = pq.read_table('runs/foundation_forecasting/embeddings/train_index.parquet').to_pandas()
-assert len(I) == E.shape[0]
-sample_id = int(I.iloc[0]['sample_id'])
-row_index = int(I.iloc[0]['row_index'])
-z = E[row_index]  # a 768-dimensional float32 embedding for sample_id
-print(sample_id, z.shape)
-```
-
-`row_index` is not necessarily equal to `sample_id` or `EVENT_ID`. The `--export-format both` option also produces Parquet embedding shards, at the cost of more disk usage. Do not commit patient embeddings to this public GitHub repository.
 
 ## 10. File-by-file guide
 
@@ -315,19 +254,5 @@ print(sample_id, z.shape)
 | `test_model.py` | Basic model tests | Recommended |
 | `benchmark_forecasting.py` | Optional performance benchmark | Optional |
 
-Not included in this public release: `test_licfm.py` and `test_dynamic.py` (aliases for `test_forecasting.py`), `benchmark_speed.py` (alias for the benchmark), `benchmark_compare.py` (information-only stub), and `diagnose_licfm_batches.py` (one-off slowdown investigation).
-
-## 11. Common problems
-
-| Symptom | What to check |
-| --- | --- |
-| Missing `robust_stats.json` | Locate the original TRAIN-fitted normalization stats; pass `--stats` explicitly. The GitHub scripts alone cannot reproduce those statistics. |
-| Missing `type_embeddings.npy` | Finish the HarmoICU BioLORD generation step; pass the correct index and matrix paths. |
-| `No Parquet files ... /data` | Run the conversion script; the pretraining loader does not read HarmoICU raw shards directly. |
-| GPU out of memory | Lower `BATCH_SIZE` and/or `GROUPS_PER_BATCH`; test in an isolated run. |
-| Wrong checkpoint method | Use a checkpoint created by the current continuous-time GMM trainer, not an earlier VICReg checkpoint. |
-| Resume configuration mismatch | Keep the original model, LR-schedule, dataset and task parameters; use a new output folder for a deliberate change. |
-| Checkpoint exists but exported vectors are missing | Run the explicit export step after pretraining. |
-| Shard count differs from HarmoICU | The converter combines multiple input shards per output file by design. |
 
 Return to [LICFM repository overview](../README.md) or continue with [downstream evaluation](../LICFM_test/README.md).
