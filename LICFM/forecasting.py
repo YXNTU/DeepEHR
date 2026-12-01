@@ -210,7 +210,7 @@ class ForecastStayStream(IterableDataset):
     """Same immutable parquet dataset; deterministic patient-level train/val separation."""
     def __init__(self, dataset_dir: Path, obs_ids: np.ndarray, opt: ForecastOptions,
                  seed:int=42,epoch:int=0, validation:bool=False,val_fraction:float=0.02,
-                 source_split:str='all',max_shards:int=0,max_samples:int=0,
+                 source_split:str='train',max_shards:int=0,max_samples:int=0,
                  read_batch_size:int=64):
         super().__init__()
         self.dataset_dir=Path(dataset_dir)
