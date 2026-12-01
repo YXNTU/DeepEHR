@@ -264,8 +264,6 @@ bash stop.sh
 
 The validation split is deterministic based on `SAMPLE_ID` and seed, rather than a fresh random sample at each run. The original official `TEST` partition is not used for supervised head training or early stopping. Unknown multilabel targets are masked from loss calculations.
 
-**Important evaluation qualification:** if the LICFM encoder was pretrained using all stays, including those assigned to the downstream TEST partition, the encoder training is **transductive (unlabeled pretraining includes test-stay trajectories)**. Supervised head TEST labels are still held out. These are different claims and should be reported separately in the paper.
-
 ## 10. Output files, resuming, and overwriting
 
 For each task the program writes to:
