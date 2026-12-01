@@ -1,0 +1,227 @@
+﻿ROW_INDEX,EVENT_ID,TYPE,NAME,UNIT,CATEGORY_ID,ENCODING_TEXT
+0,1,OBS,Alkaline Phosphatase,iu/l,0,Clinical observations and physiological measurements: Alkaline Phosphatase.
+1,2,OBS,Anion Gap,meq/l,0,Clinical observations and physiological measurements: Anion Gap.
+2,3,OBS,Aspartate Aminotransferase,iu/l,0,Clinical observations and physiological measurements: Aspartate Aminotransferase.
+3,4,OBS,Bicarbonate,meq/l,0,Clinical observations and physiological measurements: Bicarbonate.
+4,5,OBS,Bilirubin,mg/dl,0,Clinical observations and physiological measurements: Bilirubin.
+5,6,OBS,Total Calcium,mg/dl,0,Clinical observations and physiological measurements: Total Calcium.
+6,7,OBS,Chloride,meq/l,0,Clinical observations and physiological measurements: Chloride.
+7,8,OBS,Creatinine,mg/dl,0,Clinical observations and physiological measurements: Creatinine.
+8,9,OBS,Glucose,mg/dl,0,Clinical observations and physiological measurements: Glucose.
+9,10,OBS,Magnesium,mg/dl,0,Clinical observations and physiological measurements: Magnesium.
+10,11,OBS,Phosphate,mg/dl,0,Clinical observations and physiological measurements: Phosphate.
+11,12,OBS,Potassium,meq/l,0,Clinical observations and physiological measurements: Potassium.
+12,13,OBS,Sodium,meq/l,0,Clinical observations and physiological measurements: Sodium.
+13,14,OBS,Troponin I,,0,Clinical observations and physiological measurements: Troponin I.
+14,15,OBS,Blood Urea Nitrogen,mg/dl,0,Clinical observations and physiological measurements: Blood Urea Nitrogen.
+15,16,OBS,Basophils (Percentage),%,0,Clinical observations and physiological measurements: Basophils (Percentage).
+16,17,OBS,Eosinophils (Percentage),%,0,Clinical observations and physiological measurements: Eosinophils (Percentage).
+17,18,OBS,Hematocrit,%,0,Clinical observations and physiological measurements: Hematocrit.
+18,19,OBS,Hemoglobin,g/dl,0,Clinical observations and physiological measurements: Hemoglobin.
+19,20,OBS,Lymphocytes (Percentage),%,0,Clinical observations and physiological measurements: Lymphocytes (Percentage).
+20,21,OBS,Monocytes (Percentage),%,0,Clinical observations and physiological measurements: Monocytes (Percentage).
+21,22,OBS,Neutrophils (Percentage),%,0,Clinical observations and physiological measurements: Neutrophils (Percentage).
+22,23,OBS,Platelets,k/ul,0,Clinical observations and physiological measurements: Platelets.
+23,24,OBS,Red Blood Cell Distribution Width,%,0,Clinical observations and physiological measurements: Red Blood Cell Distribution Width.
+24,25,OBS,Red Blood Cell (Count),m/ul,0,Clinical observations and physiological measurements: Red Blood Cell (Count).
+25,26,OBS,White Blood Cells (Count),k/ul,0,Clinical observations and physiological measurements: White Blood Cells (Count).
+26,27,OBS,Partial Thromboplastin Time,sec,0,Clinical observations and physiological measurements: Partial Thromboplastin Time.
+27,28,OBS,Base Excess,meq/l,0,Clinical observations and physiological measurements: Base Excess.
+28,29,OBS,Ionized Calcium,mmol/l,0,Clinical observations and physiological measurements: Ionized Calcium.
+29,30,OBS,Lactate,mmol/l,0,Clinical observations and physiological measurements: Lactate.
+30,31,OBS,Arterial Partial Pressure of Carbon Dioxide,mmhg,0,Clinical observations and physiological measurements: Arterial Partial Pressure of Carbon Dioxide.
+31,32,OBS,pH,units,0,Clinical observations and physiological measurements: pH.
+32,33,OBS,Creatine Kinase,iu/l,0,Clinical observations and physiological measurements: Creatine Kinase.
+33,34,OBS,International Normalized Ratio,,0,Clinical observations and physiological measurements: International Normalized Ratio.
+34,35,OBS,Alanine Aminotransferase,iu/l,0,Clinical observations and physiological measurements: Alanine Aminotransferase.
+35,36,OBS,Albumin,g/dl,0,Clinical observations and physiological measurements: Albumin.
+36,37,OBS,Amylase,iu/l,0,Clinical observations and physiological measurements: Amylase.
+37,38,OBS,Lipase,iu/l,0,Clinical observations and physiological measurements: Lipase.
+38,39,OBS,Uric Acid,mg/dl,0,Clinical observations and physiological measurements: Uric Acid.
+39,40,OBS,Fibrinogen,mg/dl,0,Clinical observations and physiological measurements: Fibrinogen.
+40,41,OBS,Osmolality,mosm/kg,0,Clinical observations and physiological measurements: Osmolality.
+41,42,OBS,Ketone,,0,Clinical observations and physiological measurements: Ketone.
+42,43,OBS,"Specific Gravity, Urine",,0,"Clinical observations and physiological measurements: Specific Gravity, Urine."
+43,44,OBS,Vancomycin,ug/ml,0,Clinical observations and physiological measurements: vancomycin blood drug concentration measurement.
+44,45,OBS,Lactate Dehydrogenase,iu/l,0,Clinical observations and physiological measurements: Lactate Dehydrogenase.
+45,46,OBS,Globulin,g/dl,0,Clinical observations and physiological measurements: Globulin.
+46,47,OBS,"Total Protein, Blood/Serum",g/dl,0,"Clinical observations and physiological measurements: Total Protein, Blood/Serum."
+47,48,OBS,Hemoglobin A1c,%,0,Clinical observations and physiological measurements: Hemoglobin A1c.
+48,49,OBS,HDL Cholesterol,mg/dl,0,Clinical observations and physiological measurements: HDL Cholesterol.
+49,50,OBS,LDL Cholesterol,mg/dl,0,Clinical observations and physiological measurements: LDL Cholesterol.
+50,51,OBS,Total Cholesterol,mg/dl,0,Clinical observations and physiological measurements: Total Cholesterol.
+51,52,OBS,Triglycerides,mg/dl,0,Clinical observations and physiological measurements: Triglycerides.
+52,53,OBS,Troponin T,,0,Clinical observations and physiological measurements: Troponin T.
+53,54,OBS,Eosinophils (Count),#/ul,0,Clinical observations and physiological measurements: Eosinophils (Count).
+54,55,OBS,Oxygen Saturation,%,0,Clinical observations and physiological measurements: Oxygen Saturation.
+55,56,OBS,Ammonia,umol/l,0,Clinical observations and physiological measurements: Ammonia.
+56,57,OBS,Nucleated Red Blood Cells (Percentage),%,0,Clinical observations and physiological measurements: Nucleated Red Blood Cells (Percentage).
+57,58,OBS,Cortisol,ug/dl,0,Clinical observations and physiological measurements: Cortisol.
+58,59,OBS,Carboxyhemoglobin,%,0,Clinical observations and physiological measurements: Carboxyhemoglobin.
+59,60,OBS,C-Reactive Protein,mg/l,0,Clinical observations and physiological measurements: C-Reactive Protein.
+60,61,OBS,Benzodiazepine,,0,Clinical observations and physiological measurements: Benzodiazepine.
+61,62,OBS,Ferritin,ng/ml,0,Clinical observations and physiological measurements: Ferritin.
+62,63,OBS,Iron,ug/dl,0,Clinical observations and physiological measurements: Iron.
+63,64,OBS,Transferrin,mg/dl,0,Clinical observations and physiological measurements: Transferrin.
+64,65,OBS,Immunoglobulin G,mg/dl,0,Clinical observations and physiological measurements: Immunoglobulin G.
+65,66,OBS,Lymphocytes (Count),#/ul,0,Clinical observations and physiological measurements: Lymphocytes (Count).
+66,67,OBS,Gamma-Glutamyl Transferase,iu/l,0,Clinical observations and physiological measurements: Gamma-Glutamyl Transferase.
+67,68,OBS,Free Thyroxine,ng/dl,0,Clinical observations and physiological measurements: Free Thyroxine.
+68,69,OBS,Immunoglobulin A,mg/dl,0,Clinical observations and physiological measurements: Immunoglobulin A.
+69,70,OBS,Immunoglobulin M,mg/dl,0,Clinical observations and physiological measurements: Immunoglobulin M.
+70,71,OBS,Fraction of Inspired Oxygen,%,0,Clinical observations and physiological measurements: Fraction of Inspired Oxygen.
+71,72,OBS,Arterial Partial Pressure of Oxygen,mmhg,0,Clinical observations and physiological measurements: Arterial Partial Pressure of Oxygen.
+72,73,OBS,Heart Rate,bpm,0,Clinical observations and physiological measurements: Heart Rate.
+73,74,OBS,Systolic Blood Pressure,mmhg,0,Clinical observations and physiological measurements: Systolic Blood Pressure.
+74,75,OBS,Diastolic Blood Pressure,mmhg,0,Clinical observations and physiological measurements: Diastolic Blood Pressure.
+75,76,OBS,Mean Arterial Pressure,mmhg,0,Clinical observations and physiological measurements: Mean Arterial Pressure.
+76,77,OBS,Respiratory Rate,bpm,0,Clinical observations and physiological measurements: Respiratory Rate.
+77,78,OBS,Positive End-Expiratory Pressure,cmh2o,0,Clinical observations and physiological measurements: Positive End-Expiratory Pressure.
+78,79,OBS,Temperature,deg.c,0,Clinical observations and physiological measurements: Temperature.
+79,80,OBS,Mean Airway Pressure,cmh2o,0,Clinical observations and physiological measurements: Mean Airway Pressure.
+80,81,OBS,Apnea,sec,0,Clinical observations and physiological measurements: Apnea.
+81,82,OBS,Peak Inspiratory Pressure,cmh2o,0,Clinical observations and physiological measurements: Peak Inspiratory Pressure.
+82,83,OBS,Plateau Pressure,cmh2o,0,Clinical observations and physiological measurements: Plateau Pressure.
+83,84,OBS,Weight,kg,0,Clinical observations and physiological measurements: Weight.
+84,85,OBS,Height,cm,0,Clinical observations and physiological measurements: Height.
+85,86,OBS,Venous Partial Pressure of Carbon Dioxide,mmhg,0,Clinical observations and physiological measurements: Venous Partial Pressure of Carbon Dioxide.
+86,87,OBS,Venous Partial Pressure of Oxygen,mmhg,0,Clinical observations and physiological measurements: Venous Partial Pressure of Oxygen.
+87,88,OBS,Central Venous Pressure,mmhg,0,Clinical observations and physiological measurements: Central Venous Pressure.
+88,89,OBS,Glasgow Coma Scale Eye Opening,,0,Clinical observations and physiological measurements: Glasgow Coma Scale Eye Opening.
+89,90,OBS,Glasgow Coma Scale Total,points,0,Clinical observations and physiological measurements: Glasgow Coma Scale Total.
+90,91,OBS,Glasgow Coma Scale Motor Response,,0,Clinical observations and physiological measurements: Glasgow Coma Scale Motor Response.
+91,92,OBS,Glasgow Coma Scale Verbal Response,,0,Clinical observations and physiological measurements: Glasgow Coma Scale Verbal Response.
+92,93,OBS,Bowel Sounds,,0,Clinical observations and physiological measurements: Bowel Sounds.
+93,94,OBS,Stool Guaiac,,0,Clinical observations and physiological measurements: Stool Guaiac.
+94,95,OBS,Pupil Size Right,,0,Clinical observations and physiological measurements: Pupil Size Right.
+95,96,OBS,Pupillary Response Right,,0,Clinical observations and physiological measurements: Pupillary Response Right.
+96,97,OBS,Capillary Refill Time,,0,Clinical observations and physiological measurements: Capillary Refill Time.
+97,98,OBS,Pupillary Response Left,,0,Clinical observations and physiological measurements: Pupillary Response Left.
+98,99,OBS,Pupil Size Left,,0,Clinical observations and physiological measurements: Pupil Size Left.
+99,100,OBS,Richmond Agitation-Sedation Scale,,0,Clinical observations and physiological measurements: Richmond Agitation-Sedation Scale.
+100,101,OBS,Delirium Scale Score,,0,Clinical observations and physiological measurements: Delirium Scale Score.
+101,102,OBS,Braden Sensory Perception,,0,Clinical observations and physiological measurements: Braden Sensory Perception.
+102,103,OBS,Braden Moisture,,0,Clinical observations and physiological measurements: Braden Moisture.
+103,104,OBS,Braden Activity,,0,Clinical observations and physiological measurements: Braden Activity.
+104,105,OBS,Braden Mobility,,0,Clinical observations and physiological measurements: Braden Mobility.
+105,106,OBS,Braden Nutrition,,0,Clinical observations and physiological measurements: Braden Nutrition.
+106,107,OBS,Braden Friction and Shear,,0,Clinical observations and physiological measurements: Braden Friction and Shear.
+107,108,MED,Insulin Regular Human,u,1,Medication administration and pharmacological treatment: administration of Insulin Regular Human.
+108,109,MED,Insulin NPH Human,u,1,Medication administration and pharmacological treatment: administration of Insulin NPH Human.
+109,110,MED,Insulin Lispro,u,1,Medication administration and pharmacological treatment: administration of Insulin Lispro.
+110,111,MED,Potassium Chloride,meq,1,Medication administration and pharmacological treatment: administration of Potassium Chloride.
+111,112,MED,Midazolam,mg,1,Medication administration and pharmacological treatment: administration of Midazolam.
+112,113,MED,Fentanyl,mg,1,Medication administration and pharmacological treatment: administration of Fentanyl.
+113,114,MED,Furosemide,mg,1,Medication administration and pharmacological treatment: administration of Furosemide.
+114,115,MED,Propofol,mg,1,Medication administration and pharmacological treatment: administration of Propofol.
+115,116,MED,Insulin Glargine,u,1,Medication administration and pharmacological treatment: administration of Insulin Glargine.
+116,117,MED,Norepinephrine,mg,1,Medication administration and pharmacological treatment: administration of Norepinephrine.
+117,118,MED,Vasopressin,u,1,Medication administration and pharmacological treatment: administration of Vasopressin.
+118,119,MED,Heparin,u,1,Medication administration and pharmacological treatment: administration of Heparin.
+119,120,MED,Hydralazine,mg,1,Medication administration and pharmacological treatment: administration of Hydralazine.
+120,121,MED,Lorazepam,mg,1,Medication administration and pharmacological treatment: administration of Lorazepam.
+121,122,MED,Haloperidol,mg,1,Medication administration and pharmacological treatment: administration of Haloperidol.
+122,123,MED,Thiamine,mg,1,Medication administration and pharmacological treatment: administration of Thiamine.
+123,124,MED,Morphine,mg,1,Medication administration and pharmacological treatment: administration of Morphine.
+124,125,MED,Dopamine,mg,1,Medication administration and pharmacological treatment: administration of Dopamine.
+125,126,MED,Metoprolol,mg,1,Medication administration and pharmacological treatment: administration of Metoprolol.
+126,127,MED,Nitroglycerin,mg,1,Medication administration and pharmacological treatment: administration of Nitroglycerin.
+127,128,MED,Levofloxacin,mg,1,Medication administration and pharmacological treatment: administration of Levofloxacin.
+128,129,MED,Metronidazole,mg,1,Medication administration and pharmacological treatment: administration of Metronidazole.
+129,130,MED,Sodium Bicarbonate,meq,1,Medication administration and pharmacological treatment: administration of Sodium Bicarbonate.
+130,131,MED,Labetalol,mg,1,Medication administration and pharmacological treatment: administration of Labetalol.
+131,132,MED,Phenylephrine,mg,1,Medication administration and pharmacological treatment: administration of Phenylephrine.
+132,133,MED,Hydromorphone,mg,1,Medication administration and pharmacological treatment: administration of Hydromorphone.
+133,134,MED,Amiodarone,mg,1,Medication administration and pharmacological treatment: administration of Amiodarone.
+134,135,MED,Vancomycin,mg,1,Medication administration and pharmacological treatment: administration of Vancomycin.
+135,136,MED,Folic Acid,mg,1,Medication administration and pharmacological treatment: administration of Folic Acid.
+136,137,MED,Milrinone,mg,1,Medication administration and pharmacological treatment: administration of Milrinone.
+137,138,MED,Dobutamine,mg,1,Medication administration and pharmacological treatment: administration of Dobutamine.
+138,139,MED,Esmolol,mg,1,Medication administration and pharmacological treatment: administration of Esmolol.
+139,140,MED,Azithromycin,mg,1,Medication administration and pharmacological treatment: administration of Azithromycin.
+140,141,MED,Cisatracurium,mg,1,Medication administration and pharmacological treatment: administration of Cisatracurium.
+141,142,MED,Famotidine,mg,1,Medication administration and pharmacological treatment: administration of Famotidine.
+142,143,MED,Octreotide,mg,1,Medication administration and pharmacological treatment: administration of Octreotide.
+143,144,MED,Magnesium Sulfate,ml,1,Medication administration and pharmacological treatment: administration of Magnesium Sulfate.
+144,145,MED,Ciprofloxacin,mg,1,Medication administration and pharmacological treatment: administration of Ciprofloxacin.
+145,146,MED,Nitroprusside,mg,1,Medication administration and pharmacological treatment: administration of Nitroprusside.
+146,147,MED,Ketamine,mg,1,Medication administration and pharmacological treatment: administration of Ketamine.
+147,148,MED,Dexmedetomidine,mg,1,Medication administration and pharmacological treatment: administration of Dexmedetomidine.
+148,149,MED,Meropenem,mg,1,Medication administration and pharmacological treatment: administration of Meropenem.
+149,150,MED,Epinephrine,mg,1,Medication administration and pharmacological treatment: administration of Epinephrine.
+150,151,MED,Acyclovir,mg,1,Medication administration and pharmacological treatment: administration of Acyclovir.
+151,152,MED,Clindamycin,mg,1,Medication administration and pharmacological treatment: administration of Clindamycin.
+152,153,MED,Piperacillin + Tazobactam,mg,1,Medication administration and pharmacological treatment: administration of Piperacillin + Tazobactam.
+153,154,MED,Nafcillin,mg,1,Medication administration and pharmacological treatment: administration of Nafcillin.
+154,155,MED,Argatroban,mg,1,Medication administration and pharmacological treatment: administration of Argatroban.
+155,156,MED,Linezolid,mg,1,Medication administration and pharmacological treatment: administration of Linezolid.
+156,157,MED,Gentamicin,mg,1,Medication administration and pharmacological treatment: administration of Gentamicin.
+157,158,MED,Fluconazole,mg,1,Medication administration and pharmacological treatment: administration of Fluconazole.
+158,159,MED,Penicillin G,mg,1,Medication administration and pharmacological treatment: administration of Penicillin G.
+159,160,MED,Mannitol,mg/min,1,Medication administration and pharmacological treatment: administration of Mannitol.
+160,161,MED,Micafungin,mg,1,Medication administration and pharmacological treatment: administration of Micafungin.
+161,162,MED,Piperacillin,mg,1,Medication administration and pharmacological treatment: administration of Piperacillin.
+162,163,MED,Cefepime,mg,1,Medication administration and pharmacological treatment: administration of Cefepime.
+163,164,MED,Cefazolin,mg,1,Medication administration and pharmacological treatment: administration of Cefazolin.
+164,165,MED,Acetaminophen,mg,1,Medication administration and pharmacological treatment: administration of Acetaminophen.
+165,166,MED,Eptifibatide,mg,1,Medication administration and pharmacological treatment: administration of Eptifibatide.
+166,167,MED,Calcium Gluconate,mg,1,Medication administration and pharmacological treatment: administration of Calcium Gluconate.
+167,168,MED,Atracurium,mg,1,Medication administration and pharmacological treatment: administration of Atracurium.
+168,169,MED,Nesiritide,mg,1,Medication administration and pharmacological treatment: administration of Nesiritide.
+169,170,MED,Lepirudin,mg,1,Medication administration and pharmacological treatment: administration of Lepirudin.
+170,171,PROC,Endotracheal Intubation,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Endotracheal Intubation."
+171,172,PROC,Endotracheal Extubation,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Endotracheal Extubation."
+172,173,PROC,Pleural Drainage With Device,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Pleural Drainage With Device."
+173,174,PROC,Tracheostomy Creation,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Tracheostomy Creation."
+174,175,PROC,Gastrostomy Tube Insertion,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Gastrostomy Tube Insertion."
+175,176,PROC,External Ventricular Drain Placement,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, External Ventricular Drain Placement."
+176,177,PROC,Intracranial Pressure Monitor Insertion,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Intracranial Pressure Monitor Insertion."
+177,178,PROC,Temporary Cardiac Pacing Device Insertion,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Temporary Cardiac Pacing Device Insertion."
+178,179,PROC,Pleural Drain Removal,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Pleural Drain Removal."
+179,180,PROC,Pericardial Drainage Catheter Removal,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Pericardial Drainage Catheter Removal."
+180,181,CONT,Invasive Mechanical Ventilation,h,2,"Clinical procedures and therapeutic interventions: continuous treatment with recorded duration, Invasive Mechanical Ventilation."
+181,182,CONT,Hemodialysis Treatment,h,2,"Clinical procedures and therapeutic interventions: continuous treatment with recorded duration, Hemodialysis Treatment."
+182,183,CONT,Peritoneal Dialysis Treatment,h,2,"Clinical procedures and therapeutic interventions: continuous treatment with recorded duration, Peritoneal Dialysis Treatment."
+183,184,CONT,Continuous Renal Replacement Therapy,h,2,"Clinical procedures and therapeutic interventions: continuous treatment with recorded duration, Continuous Renal Replacement Therapy."
+184,185,CONT,Noninvasive Ventilatory Support,h,2,"Clinical procedures and therapeutic interventions: continuous treatment with recorded duration, Noninvasive Ventilatory Support."
+185,186,CONT,Therapeutic Plasma Exchange,h,2,"Clinical procedures and therapeutic interventions: continuous treatment with recorded duration, Therapeutic Plasma Exchange."
+186,187,MED,Levetiracetam,mg,1,Medication administration and pharmacological treatment: administration of Levetiracetam.
+187,188,MED,Rocuronium,mg,1,Medication administration and pharmacological treatment: administration of Rocuronium.
+188,189,MED,Ceftriaxone,mg,1,Medication administration and pharmacological treatment: administration of Ceftriaxone.
+189,190,MED,Acetylcysteine,mg,1,Medication administration and pharmacological treatment: administration of Acetylcysteine.
+190,191,MED,Ceftazidime,mg,1,Medication administration and pharmacological treatment: administration of Ceftazidime.
+191,192,MED,Doxycycline,mg,1,Medication administration and pharmacological treatment: administration of Doxycycline.
+192,193,MED,Ampicillin,mg,1,Medication administration and pharmacological treatment: administration of Ampicillin.
+193,194,MED,Daptomycin,mg,1,Medication administration and pharmacological treatment: administration of Daptomycin.
+194,195,PROC,Nasal Enteral Tube Insertion,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Nasal Enteral Tube Insertion."
+195,196,MED,Nicardipine,ml/min,1,Medication administration and pharmacological treatment: administration of Nicardipine.
+196,197,MED,Diltiazem,ml/min,1,Medication administration and pharmacological treatment: administration of Diltiazem.
+197,198,MED,Bumetanide,ml/min,1,Medication administration and pharmacological treatment: administration of Bumetanide.
+198,199,MED,Pantoprazole,ml/min,1,Medication administration and pharmacological treatment: administration of Pantoprazole.
+199,200,MED,Lidocaine,ml/min,1,Medication administration and pharmacological treatment: administration of Lidocaine.
+200,201,MED,Ipratropium,mg,1,Medication administration and pharmacological treatment: administration of Ipratropium.
+201,202,MED,Cefuroxime,mg,1,Medication administration and pharmacological treatment: administration of Cefuroxime.
+202,203,MED,Metamizole,mg,1,Medication administration and pharmacological treatment: administration of Metamizole.
+203,204,MED,Clonidine,mg,1,Medication administration and pharmacological treatment: administration of Clonidine.
+204,205,MED,Albuterol,mg,1,Medication administration and pharmacological treatment: administration of Albuterol.
+205,206,MED,Aspirin,mg,1,Medication administration and pharmacological treatment: administration of Aspirin.
+206,207,MED,Urapidil,mg,1,Medication administration and pharmacological treatment: administration of Urapidil.
+207,208,MED,Captopril,mg,1,Medication administration and pharmacological treatment: administration of Captopril.
+208,209,MED,Insulin Aspart,u,1,Medication administration and pharmacological treatment: administration of Insulin Aspart.
+209,210,MED,Amoxicillin + Clavulanic Acid,mg,1,Medication administration and pharmacological treatment: administration of Amoxicillin + Clavulanic Acid.
+210,211,MED,Potassium Phosphate,mmol,1,Medication administration and pharmacological treatment: administration of Potassium Phosphate.
+211,212,MED,Hydrocortisone,mg,1,Medication administration and pharmacological treatment: administration of Hydrocortisone.
+212,213,MED,Phenytoin,mg,1,Medication administration and pharmacological treatment: administration of Phenytoin.
+213,214,MED,Calcium Chloride,mmol,1,Medication administration and pharmacological treatment: administration of Calcium Chloride.
+214,215,MED,Nimodipine,mg,1,Medication administration and pharmacological treatment: administration of Nimodipine.
+215,216,MED,Clonazepam,mg,1,Medication administration and pharmacological treatment: administration of Clonazepam.
+216,217,MED,Aminophylline,mg,1,Medication administration and pharmacological treatment: administration of Aminophylline.
+217,218,MED,Remifentanil,mg,1,Medication administration and pharmacological treatment: administration of Remifentanil.
+218,219,MED,Thiopental,mg,1,Medication administration and pharmacological treatment: administration of Thiopental.
+219,220,MED,Levosimendan,mg,1,Medication administration and pharmacological treatment: administration of Levosimendan.
+220,221,MED,Iloprost,mg,1,Medication administration and pharmacological treatment: administration of Iloprost.
+221,222,PROC,Arterial Line Insertion,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Arterial Line Insertion."
+222,223,PROC,Midline Catheter Insertion,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Midline Catheter Insertion."
+223,224,PROC,Urinary Foley Catheter Insertion,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Urinary Foley Catheter Insertion."
+224,225,PROC,Central Venous Access Catheter Insertion,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Central Venous Access Catheter Insertion."
+225,226,PROC,Temporary Cardiac Pacing Wire Removal,,2,"Clinical procedures and therapeutic interventions: discrete procedure event, Temporary Cardiac Pacing Wire Removal."
