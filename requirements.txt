@@ -1,0 +1,23 @@
+# LICFM — shared Python requirements
+# Applies to HarmoICU, CCMedFM, and CCMedFM_test.
+# Reference development environment: Python 3.10.20 (Windows).
+# These are direct dependencies; pip installs transitive dependencies automatically.
+#
+# For NVIDIA GPUs, install a PyTorch build compatible with your CUDA driver first:
+# https://pytorch.org/get-started/locally/
+# Reference environment used torch 2.11.0+cu128; the CUDA local-version
+# suffix is intentionally omitted here for platform portability.
+
+# Data construction and processing
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==23.0.1
+tqdm==4.67.3
+PyYAML==6.0.3
+
+# Foundation model and downstream evaluation
+torch==2.11.0
+scikit-learn==1.7.2
+
+# Medical concept embeddings (BioLORD)
+sentence-transformers==6.0.1
