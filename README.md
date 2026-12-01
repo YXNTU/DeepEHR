@@ -131,7 +131,7 @@ Follow **[LICFM_test/README.md](LICFM_test/README.md)** to align exported embedd
 - **NWICU:** https://physionet.org/content/nwicu-northwestern-icu/0.1.0/
 
 
-**Pretrained weights:** 
+**Pretrained Weights:** The pretrained LICFM model weights used in this study are available on [Hugging Face](https://huggingface.co/YXNTU/LICFM) .
 
 ## Citation
 Coming soon.
