@@ -26,7 +26,7 @@ The current HarmoICU dataset contains **420,830 ICU stays** from **eight source 
 
 ## HarmoICU: harmonizing eight ICU databases
 
-<img width="1095" height="369" alt="image" src="https://github.com/user-attachments/assets/83645a5a-b981-4177-a332-1f333b041943" />
+<img width="1805" height="620" alt="image" src="https://github.com/user-attachments/assets/95a1ff72-45b6-4ff8-a7b7-5172d19701d5" />
 
 *HarmoICU brings eight heterogeneous ICU data sources into a shared, time-stamped representation. The final model input contains structured events with `SAMPLE_ID`, `HOURS`, `EVENT_ID`, and `VALUE`. The harmonized first-48-hour input supports six currently implemented downstream evaluation groups.*
 
@@ -36,7 +36,7 @@ For original data requirements, mapping policies, staged construction commands, 
 
 ## Framework
 
-![LICFM model: structured ICU events grouped by type and by time, followed by two attention branches](figures/licfm_architecture.png)
+<img width="1767" height="546" alt="image" src="https://github.com/user-attachments/assets/424aa3b5-eb8a-4c1b-8647-8ade446420ce" />
 
 *Overview of the dual-view architecture. The type-first branch groups repeated events of the same clinical type; the time-first branch groups events into temporal patches. Each branch aggregates longitudinal information through learnable queries, and their outputs are combined to form a patient representation.*
 
@@ -51,7 +51,7 @@ The model produces a **768-dimensional patient representation** for downstream t
 
 ### Pretraining dynamics
 
-![LICFM training loss, learning rate and observation forecasting error over 100 epochs](figures/pretraining_dynamics.png)
+<img width="1940" height="579" alt="image" src="https://github.com/user-attachments/assets/75d069a7-e18c-4473-ae9f-3a7c03f5f777" />
 
 *Illustrative training history from the supplied experiment: pretraining objective, learning-rate schedule, and observation-forecasting error across 100 epochs. Curves show training and validation behavior; they are not downstream benchmark scores.*
 
@@ -72,25 +72,25 @@ LICFM is evaluated against sequence models, clinical-language-based representati
 
 ### Clinical outcome prediction
 
-![Performance comparison on mortality, length of stay and readmission](figures/clinical_outcomes.png)
+<img width="1487" height="645" alt="image" src="https://github.com/user-attachments/assets/a4b95bb7-27b6-4fbb-b02c-4c83ba0cc9ee" />
 
 *Mortality and readmission are evaluated using AUROC; ICU length of stay is evaluated using weighted κ.*
 
 ### Disease phenotyping
 
-![Comparison of macro-AUROC for disease phenotyping](figures/disease_phenotyping.png)
+<img width="1071" height="522" alt="image" src="https://github.com/user-attachments/assets/af7a35ec-584d-48cf-9339-19fe60f63a98" />
 
 *Macro-AUROC for disease phenotyping across the evaluated methods.*
 
 ### Procedure and medication prediction
 
-![Comparison of macro-AUROC for procedure and medication prediction](figures/intervention_prediction.png)
+<img width="1273" height="780" alt="image" src="https://github.com/user-attachments/assets/df76bf9b-8212-42ee-adef-1c3c72322722" />
 
 *Macro-AUROC for procedure and medication prediction. Medication prediction concerns future medication-related labels, which are distinct from the administered-medication events used as inputs.*
 
 ### Patient representation visualization
 
-![Two-dimensional visualization of LICFM patient embeddings across six clinical task groups](figures/patient_embeddings.png)
+<img width="1313" height="800" alt="image" src="https://github.com/user-attachments/assets/fc9c9cdb-c691-4cd1-bf9d-eb8e54ea269e" />
 
 *Two-dimensional patient-embedding visualizations, colored according to outcome classes or task-specific labels. These plots provide qualitative views of the learned representation geometry; overlap and apparent separation in a two-dimensional projection should not be interpreted as standalone proof of clinical validity.*
 
