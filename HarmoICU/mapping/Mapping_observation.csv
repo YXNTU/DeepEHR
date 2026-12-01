@@ -1,0 +1,108 @@
+﻿UMLS_Name,EHRSHOT_IDs,eICU_IDs,HIRID_IDs,INSPIRE_IDs,MIMIC3_IDs,MIMIC4_IDs,NWICU_IDs,SICdb_IDs
+Alanine Aminotransferase,measurement:Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma,lab:ALT (SGPT),20002600,labs:Alanine transaminase,50861 | 769 | 220644,50861 | 220644,labevents:Alanine Aminotransferase (ALT),laboratory:GPT (ALT / ALAT) (ZL)
+Albumin,measurement:Albumin [Mass/volume] in Serum or Plasma,lab:albumin,,labs:Albumin,50862 | 772 | 227456 | 1521 | 3727 | 50835 | 51025 | 51046 | 51069 | 51011,50862 | 227456 | 51025 | 51046,labevents:Albumin,
+Alkaline Phosphatase,measurement:Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma,,,labs:Alkaline phosphatase,50863 | 773 | 225612 | 3728,50863 | 225612,labevents:Alkaline Phosphatase,laboratory:Alkalische Phosphatase (ZL)
+Ammonia,measurement:Ammonia [Moles/volume] in Plasma,lab:ammonia,,,50866 | 220580,50866 | 220580,labevents:Ammonia,laboratory:Ammoniak (ZL)
+Amylase,measurement:Amylase [Enzymatic activity/volume] in Serum or Plasma,lab:amylase,,,50867 | 775 | 220581,50867 | 220581,labevents:Amylase,laboratory:Amylase (ZL)
+Anion Gap,measurement:Anion gap in Serum or Plasma,lab:anion gap,,,50868 | 227073 | 3732,50868 | 227073 | 52500,labevents:Anion Gap,laboratory:Anionen Gap (BGA)
+Apnea,,respiratoryCharting:Apnea Ventilation,,,50 | 223876 | 1567 | 8500 | 1684 | 1491 | 3056 | 3122 | 5754 | 1975 | 6810 | 6147,223876,,
+Arterial Partial Pressure of Carbon Dioxide,measurement:Carbon dioxide [Partial pressure] in Arterial blood,lab:paCO2,20001200,labs:Partial pressure of carbon dioxide in arterial blood gas analysis,50818 | 3835 | 3836 | 3784 | 778 | 220235 | 4201,50818 | 220235,,laboratory:PCO2 (BGA)
+Arterial Partial Pressure of Oxygen,measurement:Oxygen [Partial pressure] in Arterial blood,lab:paO2,20000200,labs:Partial pressure of oxygen in arterial blood gas analysis,220224 | 779 | 490,220224,,laboratory:PO2 (BGA)
+Aspartate Aminotransferase,measurement:Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma,lab:AST (SGOT),24000330,labs:Aspartate transaminase,50878 | 770 | 220587,50878 | 220587,labevents:Asparate Aminotransferase (AST),laboratory:GOT ( AST) (ZL)
+Base Excess,,lab:Base Excess,,labs:Base excess in arterial blood gas analysis,50802 | 776 | 224828 | 74 | 4196 | 3829 |,50802 | 224828,,laboratory:BE (B) (BGA)
+Basophils (Percentage),,,,,51146,51146,labevents:Basophils,
+Benzodiazepine,measurement:Benzodiazepines [Presence] in Urine,,,,50880 | 51075,50880,,
+Bicarbonate,"measurement:Carbon dioxide, total [Moles/volume] in Serum or Plasma",lab:bicarbonate,,labs:HCO3 in arterial blood gas analysis,50882 | 227443 | 51076 | 50803,50882 | 227443 | 50803,labevents:Total CO2,laboratory:HCO3 act (BGA)
+Bilirubin,measurement:Bilirubin.total [Mass/volume] in Serum or Plasma,lab:direct bilirubin|lab:total bilirubin,,labs:Total bilirubin,50885 | 225690 | 51028 | 50883 | 803 | 225651 | 51012 | 50838 | 51049 | 848 | 50884 | 3765,50885 | 225690 | 51028 | 225651 | 50838 | 51049 | 50884,"labevents:Bilirubin, Total",laboratory:Bilirubin (gesamt) (ZL)
+Blood Urea Nitrogen,measurement:Urea nitrogen [Mass/volume] in Serum or Plasma,lab:BUN,,labs:Blood urea nitrogen,51006 | 51104 | 781 | 1162 | 225624 | 3737,51006 | 51104 | 225624,labevents:Urea Nitrogen,
+Bowel Sounds,,,,,224004 | 80,224004,,
+Braden Activity,,,,,224056,224056,,
+Braden Friction and Shear,,,,,224059,224059,,
+Braden Mobility,,,,,224057,224057,,
+Braden Moisture,,,,,224055,224055,,
+Braden Nutrition,,,,,224058,224058,,
+Braden Sensory Perception,,,,,224054,224054,,
+C-Reactive Protein,measurement:C reactive protein [Mass/volume] in Serum or Plasma,lab:CRP,20002200,labs:High-sensitive CRP,227444 | 50889,227444 | 50889,labevents:C-Reactive Protein,laboratory:C-reaktives Protein (ZL)
+Capillary Refill Time,,,,,223951 | 224308 | 115 | 8377,223951 | 224308,,
+Carboxyhemoglobin,,lab:Carboxyhemoglobin,,,50805,50805,labevents:Carboxyhemoglobin,laboratory:CO-Hämoglobin (BGA)
+Central Venous Pressure,measurement:cvp,nurseCharting:CVP | nurseCharting:CVP (mmHg),700|15001441|960,vitals:Central venous pressure,220074,220074,,data_float_h:CentralVenousPressure
+Chloride,measurement:Chloride [Moles/volume] in Serum or Plasma,lab:chloride,,labs:Chloride,50902 | 788 | 1523 | 220602 | 3747 | 4193 | 50839 | 51030 | 51050 | 51062 | 51078 | 50806 | 226536,50902 | 220602 | 50839 | 51030 | 51050 | 51062 | 50806 | 226536 | 52535,labevents:Chloride,laboratory:Chlorid im Liquor (ZL)
+Cortisol,measurement:Cortisol [Mass/volume] in Serum or Plasma,lab:cortisol,,,50909 | 227463 | 1638,50909 | 227463,labevents:Cortisol,
+Creatine Kinase,measurement:Creatine kinase [Enzymatic activity/volume] in Serum or Plasma,,24000210,labs:Creatine kinase | labs:Creatine kinase-MB,50910,50910,labevents:Creatine Kinase (CK),laboratory:Creatinkinase (ZL)
+Creatinine,measurement:Creatinine [Mass/volume] in Serum or Plasma,lab:creatinine,20000600,labs:Creatinine,50912 | 791 | 220615 | 1525 | 3750 | 50841,50912 | 220615 | 50841 | 52024 | 229761 | 52546 | 51081,labevents:Creatinine,
+Delirium Scale Score,,nurseCharting:Delirium Scale/Score,,,228332,228332,,
+Diastolic Blood Pressure,measurement:Diastolic blood pressure,nurseCharting:Non-Invasive BP Diastolic | nurseCharting:Invasive BP Diastolic,120,vitals:Non-invasive diastolic blood pressure | ward_vitals:Non-invasive diastolic blood pressure | vitals:Arterial diastolic blood pressure | vitals:Pulmonary artery diastolic blood pressure,8368 | 220051 | 225310 | 8555 | 8441 | 220180 | 8440 | 224643,220051 | 225310 | 220180 | 224643,chartevents:BP DIASTOLIC,data_float_h:BloodPressureNIDiastolic
+Eosinophils (Count),,,,,51199,51199 | 52073 |,labevents:Absolute Eosinophil Count,
+Eosinophils (Percentage),,,,,51200 | 51444 | 51347 | 51419 | 51114 | 51368 | 3754,51200 | 51444 | 51419 | 51114 | 51368,labevents:Eosinophils,laboratory:Eosinophile (ZL)
+Ferritin,measurement:Ferritin [Mass/volume] in Serum or Plasma,lab:Ferritin,,,50924,50924,labevents:Ferritin,laboratory:Ferritin (ZL)
+Fibrinogen,measurement:|FIBRIN|FIBRINOGEN OSL,lab:fibrinogen,,"labs:Fibrinogen | labs:D-dimer (fibrinogen equivalent units, FEU)",51214 | 806 | 1528 | 227468,51214 | 227468,"labevents:Fibrinogen, Functional",laboratory:Fibrinogen (ZL)
+Fraction of Inspired Oxygen,measurement:fio2,respiratoryCharting:Set Fraction of Inspired Oxygen (FIO2),2010,vitals:Fraction of inspired oxygen | ward_vitals:Fraction inspired oxygen,3420 | 223835 | 3422 | 189,223835,,data_float_h:FIO2
+Free Thyroxine,measurement:Thyroxine (T4) free [Mass/volume] in Serum or Plasma,lab:free T4,,,50995,50995,"labevents:Thyroxine (T4), Free",laboratory:Freies Thyroxin (ZL)
+Gamma-Glutamyl Transferase,measurement:Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma,,24000370,,50927,50927,labevents:Gamma Glutamyltransferase,laboratory:Gamma-GT (ZL)
+Glasgow Coma Scale Eye Opening,,nurseCharting:Eye Opening,10000300,ward_vitals:Glasgow Coma Scale (Eye),220739 | 184,220739,,
+Glasgow Coma Scale Motor Response,,nurseCharting:Motor Response,10000200,ward_vitals:Glasgow Coma Scale (Motor),223901 | 454,223901,,
+Glasgow Coma Scale Verbal Response,,nurseCharting:Verbal Response,10000100,ward_vitals:Glasgow Coma Scale (Verbal),223900 | 723,223900,,
+Globulin,measurement:Globulin [Mass/volume] in Serum,,,,50930,50930,labevents:Globulin,
+Glucose,measurement:Glucose [Mass/volume] in Serum or Plasma|measurement:Glucose [Mass/volume] in Blood,lab:glucose,,labs:Glucose,50931 | 811 | 50809 | 1529 | 807 | 225664 | 220621 | 3745 | 226537,50931 | 50809 | 225664 | 220621 | 226537 | 52569,labevents:Glucose,laboratory:Glukose im Punktat (ZL)
+HDL Cholesterol,measurement:2085-9|HDL|HDL CHOLESTEROL,lab:HDL,,,50904,50904,"labevents:Cholesterol, HDL",laboratory:HDL-Cholesterin (ZL)
+Heart Rate,measurement:Heart rate|measurement:heart rate,nurseCharting:Heart Rate|vitalPeriodic:heartrate,200,vitals:Heart rate | ward_vitals:Heart rate,211 | 220045,220045,,data_float_h:HeartRateECG
+Height,measurement:height,,,,226707 | 226730 | 1394,226707 | 226730,chartevents:HEIGHT,
+Hematocrit,measurement:Hematocrit [Volume Fraction] of Blood,lab:Hct,,labs:Hematocrit,51221 | 813 | 3761 | 50810 | 220545,51221 | 50810 | 220545 | 226540 | 51638,labevents:Hematocrit,laboratory:Hämatokrit (BGA)
+Hemoglobin,measurement:Hemoglobin [Mass/volume] in Blood,lab:Hgb,,labs:Hemoglobin | labs:Hemoglobin A1c,51222 | 814 | 220228 | 50811 | 50855,51222 | 220228 | 50811,labevents:Hemoglobin,laboratory:Hämoglobin (ZL)
+Hemoglobin A1c,measurement:Hemoglobin A1c/Hemoglobin.total in Blood,,,labs:Hemoglobin A1c,50852,50852,labevents:% Hemoglobin A1c,laboratory:HbA1c (ZL)
+Immunoglobulin A,measurement:2458-8|IGA|IMMUNOGLOBULIN A,,,,50949,50949,labevents:Immunoglobulin A,laboratory:Immunglobulin A im Liquor (ZL)
+Immunoglobulin G,measurement:2465-3|IGG|IMMUNOGLOBULIN G,,,,50950,50950,labevents:Immunoglobulin G,
+Immunoglobulin M,measurement:2472-9|IGM|IMMUNOGLOBULIN M,,,,50951,50951,labevents:Immunoglobulin M,laboratory:Immunglobulin M im Liquor (ZL)
+International Normalized Ratio,,lab:PT - INR,,,227467 | 51237 | 815,227467 | 51237,labevents:INR(PT),laboratory:PT / INR
+Ionized Calcium,measurement:Calcium.ionized [Moles/volume] in Blood,lab:ionized calcium,24000522,labs:Ionized calcium,50808 | 816 | 225667 | 3766,50808 | 225667,labevents:Free Calcium,laboratory:Calcium (ZL)
+Iron,measurement:Iron [Mass/volume] in Serum or Plasma,lab:Fe,,,50952,50952 | 50953,labevents:Iron,laboratory:Eisen (ZL)
+Ketone,,,,,51484,51484,,
+LDL Cholesterol,,lab:LDL,,,50905 | 50906,50905 | 50906,"labevents:Cholesterol, LDL, Calculated",laboratory:LDL-Cholesterin berechnet (ZL)
+Lactate,measurement:Lactate [Moles/volume] in Blood|measurement:Lactate [Moles/volume] in Serum or Plasma,lab:lactate,,labs:Lactate,50813 | 225668 | 818 | 1531,50813 | 225668,labevents:Lactate,laboratory:Lactat (ZL)
+Lactate Dehydrogenase,measurement:Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma,lab:LDH,,,50954 | 51054,50954 | 51054,"labevents:Lactate Dehydrogenase, Pleural",laboratory:LDH (ZL)
+Lipase,measurement:Lipase [Enzymatic activity/volume] in Serum or Plasma,lab:lipase,,,50956 | 225672,50956 | 225672,labevents:Lipase,laboratory:Lipase (ZL)
+Lymphocytes (Count),,,24000480,,51133,51133,labevents:Absolute Lymphocyte Count,
+Lymphocytes (Percentage),measurement:|LYM|LYMPHOCYTE % (VMOC),,,labs:Lymphocyte percentage,51244 | 51245,51244 | 51245,labevents:Lymphocytes,
+Magnesium,measurement:Magnesium [Mass/volume] in Serum or Plasma,lab:magnesium,24000230,,50960 | 821 | 220635 | 1532,50960 | 220635,labevents:Magnesium,laboratory:Magnesium (ZL)
+Mean Airway Pressure,measurement:Mean airway pressure,respiratoryCharting:Mean Airway Pressure,3000,vitals:Mean airway pressure,444 | 224697,224697,,data_float_h:Mean Airway Pressure
+Mean Arterial Pressure,measurement:mean arterial pressure,nurseCharting:MAP (mmHg) | nurseCharting:Arterial Line MAP (mmHg),110,vitals:Arterial mean blood pressure,220052 | 52 | 224 | 6702 | 224322 | 225312 | 456 | 220181,220052 | 224322 | 225312 | 220181,,data_float_h:BloodPressureArterialMAP
+Monocytes (Percentage),,,,,51254 | 51355,51254,labevents:Monocytes,laboratory:Monocyten (ZL)
+Neutrophils (Percentage),,,24000550,labs:Segmented neutrophil percentage,51256,51256,labevents:Neutrophils,
+Nucleated Red Blood Cells (Percentage),,,,,51257 | 51122,51257 | 51122,labevents:Nucleated Red Cells,
+Osmolality,,lab:serum osmolality,,,50964 | 836 | 225684,50964 | 225684,"labevents:Osmolality, Measured",
+Oxygen Saturation,observation:Oxygen saturation,nurseCharting:O2 Saturation,4000|8280,labs:Oxygen saturation in arterial blood gas analysis | vitals:Peripheral oxygen saturation | ward_vitals:Peripheral oxygen saturation | vitals:cerebral regional oxygen saturation,50817 | 220227 | 834 | 646 | 220277,50817 | 220227 | 220277 | 228232,labevents:Oxygen Saturation,data_float_h:SPO2
+Partial Thromboplastin Time,measurement:14979-9|PTT|PARTIAL THROMBOPLASTIN TIME,lab:PTT,,labs:Activated partial thromboplastin time,51275 | 825 | 1533 | 227466,51275 | 227466,labevents:PTT,laboratory:APTT (ZL)
+Peak Inspiratory Pressure,measurement:pip,,3110,vitals:Peak inspiratory pressure,535 | 224695,224695,,
+Phosphate,measurement:Phosphate [Mass/volume] in Serum or Plasma,lab:phosphate,20002500,labs:Phosphorus,50970,50970,labevents:Phosphate,
+Plateau Pressure,measurement:pplat,respiratoryCharting:Plateau Pressure,3200,vitals:Plateau pressure,543 | 224696,224696,,
+Platelets,,lab:platelets x 1000,,labs:Platelet count,51265 | 227457 | 3789 | 828,51265 | 227457,labevents:Platelet Count,
+Positive End-Expiratory Pressure,measurement:peep,respiratoryCharting:PEEP,2610,vitals:Positive end expiratory pressure,220339 | 505 | 50819 | 224700,220339 | 50819 | 224700,labevents:PEEP,data_float_h:PEEP
+Potassium,measurement:Potassium [Moles/volume] in Serum or Plasma,lab:potassium,,labs:Potassium,50971 | 829 | 1535 | 227442 | 3792 | 50822 | 227464,50971 | 227442 | 50822 | 227464 | 52610,labevents:Potassium,
+Pupil Size Left,,,,,224733 | 8467,224733,,
+Pupil Size Right,,,,,223907 | 585,223907,,
+Red Blood Cell (Count),,lab:RBC,,,51279 | 833 | 3799 | 4197,51279,,
+Red Blood Cell Distribution Width,measurement:788-0|RDW|RED CELL DISTRIBUTION WIDTH (RDW),lab:RDW,,,51277,51277,labevents:RDW,laboratory:RedCellDistributionWidth
+Respiratory Rate,measurement:Respiratory rate,lab:Respiratory Rate|nurseCharting:Respiratory Rate,5685|310,vitals:Respiration rate | ward_vitals:Respiration rate,618 | 220210 | 3603 | 224689 | 614 | 651 | 224422 | 615 | 224690,220210 | 224689 | 224422 | 224690,chartevents:RESPIRATIONS,data_float_h:RespRate
+Richmond Agitation-Sedation Scale,,nurseCharting:SEDATION SCORE,15001565,,228096,228096,,data_float_h:RASS - Richmond Agitation-Sedation Scale
+Sodium,measurement:Sodium [Moles/volume] in Serum or Plasma,lab:sodium,20000400|24000835|24000866,labs:Sodium,50983 | 837 | 1536 | 220645 | 3803 | 50824 | 226534,50983 | 220645 | 50824 | 226534 | 52623,labevents:Sodium,
+"Specific Gravity, Urine",measurement:Specific gravity of Urine,lab:urinary specific gravity,,,51498 | 227471,51498 | 227471,labevents:Specific Gravity,laboratory:Spez.Gewicht im Urin (ZL)
+Stool Guaiac,,,,,660 | 227801 | 227802,224013,,
+Systolic Blood Pressure,measurement:Systolic blood pressure,nurseCharting:Non-Invasive BP Systolic | nurseCharting:Invasive BP Systolic,100,vitals:Non-invasive systolic blood pressure | ward_vitals:Non-invasive systolic blood pressure | vitals:Arterial systolic blood pressure | vitals:Pulmonary artery systolic blood pressure,51 | 220050 | 225309 | 6701 | 455 | 220179 | 442 | 224167 | 227243,220050 | 225309 | 220179 | 224167 | 227243,chartevents:BP SYSTOLIC,data_float_h:BloodPressureNISystolic
+Temperature,measurement:temperature,lab:Temperature|nurseCharting:Temperature (C)|nurseCharting:Temperature (F)|vitalPeriodic:temperature,7100,vitals:Body temperature | ward_vitals:Body Temperature,678 | 677 | 223761 | 50825 | 676 | 679 | 3655 | 223761,223761 | 50825 | 223762,chartevents:TEMPERATURE,data_float_h:Temperature
+Total Calcium,measurement:Calcium [Mass/volume] in Serum or Plasma,lab:calcium,,labs:Calcium,786 | 1522 | 50893 | 3746 | 225625,50893 | 225625,"labevents:Calcium, Total",laboratory:Calcium (ZL)
+Total Cholesterol,measurement:Cholesterol [Mass/volume] in Serum or Plasma,lab:total cholesterol,,,50907 | 789 | 1524 | 3748 | 220603,50907 | 220603,"labevents:Cholesterol, Total",laboratory:Cholesterin (ZL)
+"Total Protein, Blood/Serum",measurement:Protein [Mass/volume] in Serum or Plasma,lab:total protein,,labs:Total protein,50976,50976,"labevents:Protein, Total",laboratory:Total-Protein im Serum (ZL)
+Transferrin,measurement:Transferrin [Mass/volume] in Serum or Plasma,lab:transferrin,,,50998,50998,labevents:Transferrin,laboratory:Transferrin (ZL)
+Triglycerides,measurement:Triglyceride [Mass/volume] in Serum or Plasma,lab:triglycerides,,,51000,51000,labevents:Triglycerides,laboratory:Triglyceride (ZL)
+Troponin T,measurement:Troponin T.cardiac [Mass/volume] in Serum or Plasma,lab:troponin - T,,labs:Troponin-T,51003 | 227429,227429,labevents:Troponin T,laboratory:hs Troponin T (ZL)
+Uric Acid,measurement:Urate [Mass/volume] in Serum or Plasma,lab:uric acid,,,51007 | 51105 | 853 | 1541 | 225695,51007 | 51105 | 225695,labevents:Uric Acid,
+Vancomycin,measurement:Vancomycin [Mass/volume] in Serum or Plasma,lab:Vancomycin - peak|lab:Vancomycin - random|lab:Vancomycin - trough,,,51009 | 855 | 227455 | 227454,51009 | 227455 | 227454,labevents:Vancomycin,laboratory:Vancomycin (ZL)
+Venous Partial Pressure of Carbon Dioxide,measurement:Carbon dioxide [Partial pressure] in Venous blood,,,,226062,226062,,
+Venous Partial Pressure of Oxygen,,,,,226063,226063,,laboratory:PO2 (BGA) ven
+Weight,measurement:weight,,10000400,,226512 | 224639 | 763 | 226531 | 581 | 580 | 226846,226512 | 224639 | 226531 | 226846,chartevents:WEIGHT/SCALE,
+White Blood Cells (Count),measurement:|WBC|WHITE BLOOD CELLS (WBC) (VMOC),lab:WBC x 1000,,labs:White blood cell count,51301 | 861 | 1127 | 1542 | 220546 | 4200 | 51300,51301 | 220546 | 51300,,laboratory:Leukocyten (ZL)
+pH,,lab:pH,,labs:pH in arterial blood gas analysis,50820 | 1126 | 780 | 223830 | 3839 | 1673 | 50831 | 780 | 4753 | 4202 | 860 | 220274,50820 | 223830 | 50831 | 220274 | 51491,labevents:pH,laboratory:PH (BGA)
+Troponin I,measurement:Troponin I.cardiac [Mass/volume] in Serum or Plasma,lab:troponin - I,,labs:Troponin-I,51002 | 851,52642,labevents:Troponin I,
+Glasgow Coma Scale Total,,,,,198,,,
+Pupillary Response Left,,,,,8466 | 3593,,,
+Pupillary Response Right,,,,,584 | 8530,,,
