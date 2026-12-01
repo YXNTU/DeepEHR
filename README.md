@@ -47,7 +47,7 @@ The two branches capture complementary structures:
 
 The current published-code candidate uses a **continuous-time observation-forecasting pretraining objective**, with a probabilistic forecasting head, to learn from observed ICU trajectories without relying on downstream task labels. This is the objective implemented in the current training code; it should not be confused with earlier experimental VICReg configurations.
 
-The model produces a **768-dimensional patient representation** for downstream tasks. For implementation, training arguments, checkpoint management, and representation export, see **[CCMedFM/README.md](CCMedFM/README.md)**. The directory name `CCMedFM` is retained temporarily for compatibility with existing code and paths; **LICFM** is the project/model name used here.
+The model produces a **768-dimensional patient representation** for downstream tasks. For implementation, training arguments, checkpoint management, and representation export, see **[LICFM/README.md](LICFM/README.md)**. The directory name `LICFM` is retained temporarily for compatibility with existing code and paths; **LICFM** is the project/model name used here.
 
 ### Pretraining dynamics
 
@@ -94,7 +94,7 @@ LICFM is evaluated against sequence models, clinical-language-based representati
 
 *Two-dimensional patient-embedding visualizations, colored according to outcome classes or task-specific labels. These plots provide qualitative views of the learned representation geometry; overlap and apparent separation in a two-dimensional projection should not be interpreted as standalone proof of clinical validity.*
 
-For task definitions, data alignment, evaluation metrics, and executable downstream commands, see **[CCMedFM_test/README.md](CCMedFM_test/README.md)**. The current downstream code implements the six groups shown above; separate downstream observation-imputation and future-observation-forecasting benchmark pipelines are not included in that folder.
+For task definitions, data alignment, evaluation metrics, and executable downstream commands, see **[LICFM_test/README.md](LICFM_test/README.md)**. The current downstream code implements the six groups shown above; separate downstream observation-imputation and future-observation-forecasting benchmark pipelines are not included in that folder.
 
 ## Repository structure
 
@@ -105,17 +105,17 @@ LICFM/
 ├── figures/                     # Figures displayed in this README
 ├── HarmoICU/                    # Multi-database harmonization and dataset construction
 │   └── README.md
-├── CCMedFM/                     # LICFM model, pretraining and representation export
+├── LICFM/                     # LICFM model, pretraining and representation export
 │   └── README.md
-└── CCMedFM_test/                # Downstream training and evaluation
+└── LICFM_test/                # Downstream training and evaluation
     └── README.md
 ```
 
 | Component | What it provides | Detailed instructions |
 |:--|:--|:--|
 | **HarmoICU** | Source-database processing, clinical-event harmonization, label generation, and dataset packaging | [HarmoICU README](HarmoICU/README.md) |
-| **CCMedFM** | Model implementation, input conversion, self-supervised pretraining, and embedding export | [Model and pretraining README](CCMedFM/README.md) |
-| **CCMedFM_test** | Patient-level downstream prediction heads, metrics, evaluation and result checks | [Downstream evaluation README](CCMedFM_test/README.md) |
+| **LICFM** | Model implementation, input conversion, self-supervised pretraining, and embedding export | [Model and pretraining README](LICFM/README.md) |
+| **LICFM_test** | Patient-level downstream prediction heads, metrics, evaluation and result checks | [Downstream evaluation README](LICFM_test/README.md) |
 
 ## Quick start
 
@@ -137,11 +137,11 @@ Obtain any required source-database credentials and source files through the ori
 
 ### 3. Pretrain LICFM and export patient representations
 
-Follow **[CCMedFM/README.md](CCMedFM/README.md)** to convert the harmonized input into the model-specific representation, verify its dependencies, run pretraining, and export patient embeddings. Model initialization and training may require additional generated normalization statistics; refer to that guide rather than treating the repository's code alone as a prepared dataset.
+Follow **[LICFM/README.md](LICFM/README.md)** to convert the harmonized input into the model-specific representation, verify its dependencies, run pretraining, and export patient embeddings. Model initialization and training may require additional generated normalization statistics; refer to that guide rather than treating the repository's code alone as a prepared dataset.
 
 ### 4. Reproduce downstream evaluation
 
-Follow **[CCMedFM_test/README.md](CCMedFM_test/README.md)** to align exported embeddings by `SAMPLE_ID`, run the supported clinical task heads, and inspect saved predictions and metrics.
+Follow **[LICFM_test/README.md](LICFM_test/README.md)** to align exported embeddings by `SAMPLE_ID`, run the supported clinical task heads, and inspect saved predictions and metrics.
 
 > **Data leakage:** The downstream encoder must not receive future events or downstream labels. The supplied dataset split is ICU-stay-based; a stay-level split alone does not guarantee that the same individual is absent from both partitions. Any use of unlabeled evaluation-set trajectories during foundation-model pretraining must be disclosed when reporting results.
 
