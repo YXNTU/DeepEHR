@@ -177,8 +177,6 @@ This is **not** the old VICReg objective described by the archived README. For a
 
 **Input policy:** static fields may exist in the generated Parquet rows, but the encoder's streaming loader currently uses only dynamic event arrays and metadata. Static AGE/GENDER/ICU_TYPE are not currently fused into the encoder by these files.
 
-**Important experimental policy:** `--pretrain-split all` is the default, so self-supervised pretraining uses original downstream train **and test** stays (transductive SSL), except for the configured self-supervised validation holdout. If the paper claims strict inductive held-out test patients, use `--pretrain-split train`, and retrain accordingly. Clearly disclose whichever protocol is used.
-
 ## 6. Start a full training run (Linux GPU)
 
 Simplest route: use the provided launcher (it starts training using `nohup`):
@@ -191,13 +189,13 @@ conda activate licfm
 RUN_EPOCHS=1 CUDA_VISIBLE_DEVICES=0 bash start_pretrain.sh
 ```
 
-`RUN_EPOCHS=1` is a **controlled pilot of the full-data run**, not a one-epoch learning-rate schedule. The initial run automatically creates `runs/foundation_forecasting/`. To continue, run the same command again; the trainer loads the existing checkpoint. To let it run the remaining epochs in one invocation:
+`RUN_EPOCHS=1` is a controlled pilot of the run, not a one-epoch learning-rate schedule. The initial run automatically creates `runs/foundation_forecasting/`. To continue, run the same command again; the trainer loads the existing checkpoint. To let it run the remaining epochs in one invocation:
 
 ```bash
 RUN_EPOCHS=100 CUDA_VISIBLE_DEVICES=0 bash start_pretrain.sh
 ```
 
-The launcher defaults to `BATCH_SIZE=64`, `GROUPS_PER_BATCH=384`, `NUM_WORKERS=0`, `PRETRAIN_SPLIT=all`, cosine learning rate `1e-4`, five warmup epochs, and a 100-epoch plan. Change batch size if GPU memory is insufficient:
+The launcher defaults to `BATCH_SIZE=64`, `GROUPS_PER_BATCH=384`, `NUM_WORKERS=0`, `PRETRAIN_SPLIT=train`, cosine learning rate `1e-4`, five warmup epochs, and a 100-epoch plan. Change batch size if GPU memory is insufficient:
 
 ```bash
 BATCH_SIZE=32 RUN_EPOCHS=1 CUDA_VISIBLE_DEVICES=0 bash start_pretrain.sh
@@ -210,7 +208,7 @@ python train.py \
   --dataset-dir dataset \
   --output-dir runs/foundation_forecasting \
   --device cuda --amp \
-  --pretrain-split all \
+  --pretrain-split train \
   --epochs 100 --run-epochs 1 \
   --batch-size 64 --groups-per-batch 384 --num-workers 0 \
   --lr 0.0001 --weight-decay 0.0001 --grad-clip 1.0 \
@@ -335,12 +333,5 @@ Not included in this public release: `test_licfm.py` and `test_dynamic.py` (alia
 | Resume configuration mismatch | Keep the original model, LR-schedule, dataset and task parameters; use a new output folder for a deliberate change. |
 | Checkpoint exists but exported vectors are missing | Run the explicit export step after pretraining. |
 | Shard count differs from HarmoICU | The converter combines multiple input shards per output file by design. |
-
-## 12. Public release and scientific reproducibility
-
-- **Do not upload** real ICU patient records, converted patient-stay rows, patient embeddings, sensitive logs, credentials, or restricted datasets.
-- Do not claim an independently held-out test population if self-supervised pretraining used `--pretrain-split all`; document the transductive protocol.
-- This release preserves the uploaded implementation, not a scientifically verified final trained artifact. Validate a full data-conversion and GPU run locally, and make sure manuscript methodology matches the actual training script and checkpoint.
-- Dataset-specific access, licensing, attribution, and permissible redistribution must be checked against each source provider and your institution's requirements.
 
 Return to [LICFM repository overview](../README.md) or continue with [downstream evaluation](../LICFM_test/README.md).
