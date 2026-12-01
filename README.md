@@ -4,7 +4,6 @@
 
 ### An EHR foundation model for clinical decision-making in intensive care
 
-**Longitudinal ICU records · Harmonized clinical events · Self-supervised representation learning**
 
 [Overview](#overview) · [Framework](#framework) · [Results](#downstream-benchmark-results) · [Quick start](#quick-start) · [Repository structure](#repository-structure)
 
