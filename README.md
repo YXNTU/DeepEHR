@@ -26,7 +26,7 @@ The current HarmoICU dataset contains **420,830 ICU stays** from **eight source 
 
 ## HarmoICU: harmonizing eight ICU databases
 
-![HarmoICU harmonization pipeline, databases, event categories and clinical tasks](figures/harmoicu_overview.png)
+<img width="1095" height="369" alt="image" src="https://github.com/user-attachments/assets/83645a5a-b981-4177-a332-1f333b041943" />
 
 *HarmoICU brings eight heterogeneous ICU data sources into a shared, time-stamped representation. The final model input contains structured events with `SAMPLE_ID`, `HOURS`, `EVENT_ID`, and `VALUE`. The harmonized first-48-hour input supports six currently implemented downstream evaluation groups.*
 
