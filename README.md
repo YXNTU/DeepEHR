@@ -13,7 +13,7 @@
 
 ## Overview
 
-**LICFM** is an electronic health record (EHR) foundation model designed to learn transferable patient representations from longitudinal intensive care unit (ICU) data. It operates on structured clinical events, including physiological observations, medication administrations, procedures, and continuous interventions, rather than requiring a single fixed feature table.
+**LICFM** is a ICU foundation model. It operates on structured clinical events, including physiological observations, medication administrations, procedures, and continuous interventions.
 
 The project consists of three connected components:
 
