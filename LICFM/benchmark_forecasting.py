@@ -23,7 +23,7 @@ def main():
     p.add_argument('--batch-size',type=int,default=64)
     p.add_argument('--seed',type=int,default=42)
     p.add_argument('--val-fraction',type=float,default=.02)
-    p.add_argument('--pretrain-split',choices=['all','train'],default='all')
+    p.add_argument('--pretrain-split',choices=['all','train'],default='train')
     p.add_argument('--report',type=Path,default=None)
     a=p.parse_args()
     opts=ForecastOptions()
