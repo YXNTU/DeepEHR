@@ -52,17 +52,17 @@ DeepEHR is systematically evaluated against three categories of baselines: deep 
 
 ### Clinical outcome prediction
 
-<img width="1487" height="645" alt="image" src="https://github.com/user-attachments/assets/a4b95bb7-27b6-4fbb-b02c-4c83ba0cc9ee" />
+<img width="1361" height="627" alt="image" src="https://github.com/user-attachments/assets/a4c33c7f-cab7-4d35-a79c-31c71b2bf6da" />
 
 
 ### Disease phenotyping
 
-<img width="1071" height="522" alt="image" src="https://github.com/user-attachments/assets/af7a35ec-584d-48cf-9339-19fe60f63a98" />
+<img width="988" height="479" alt="image" src="https://github.com/user-attachments/assets/eb96d9e4-fdf0-4818-80c6-4076c2a1f914" />
 
 
 ### Procedure and medication prediction
 
-<img width="1273" height="780" alt="image" src="https://github.com/user-attachments/assets/df76bf9b-8212-42ee-adef-1c3c72322722" />
+<img width="1172" height="730" alt="image" src="https://github.com/user-attachments/assets/3da781a9-1597-4736-aec1-1ae59e1cce13" />
 
 
 ### Patient representation visualization
