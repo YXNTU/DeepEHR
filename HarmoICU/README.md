@@ -1,6 +1,6 @@
 # HarmoICU:  Multi-Database ICU Data Harmonization
 
-**A step-by-step guide to preparing the HarmoICU dataset for LICFM.**
+**A step-by-step guide to preparing the HarmoICU dataset for DeepEHR.**
 
 HarmoICU harmonizes longitudinal, structured intensive care unit (ICU) records from eight source databases into a common representation. 
 
@@ -496,4 +496,4 @@ python generate_harmoicu_embeddings_minimal.py --overwrite
 ```
 ---
 
-**Next step:** once `dataset/` has been built and verified, proceed to the model-specific instructions in [`../LICFM/README.md`](../LICFM/README.md). For task-level evaluation, see [`../LICFM_test/README.md`](../LICFM_test/README.md).
+**Next step:** once `dataset/` has been built and verified, proceed to the model-specific instructions in [`../DeepEHR/README.md`](../DeepEHR/README.md). For task-level evaluation, see [`../DeepEHR_test/README.md`](../DeepEHR_test/README.md).

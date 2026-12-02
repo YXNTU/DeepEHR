@@ -1,6 +1,6 @@
 <div align="center">
 
-# LICFM
+# DeepEHR
 
 ### An EHR foundation model for clinical decision-making in intensive care
 
@@ -13,12 +13,12 @@
 
 ## Overview
 
-**LICFM** is a ICU foundation model. It operates on structured clinical events, including physiological observations, medication administrations, procedures, and continuous interventions.
+**DeepEHR** is a ICU foundation model. It operates on structured clinical events, including physiological observations, medication administrations, procedures, and continuous interventions.
 
 The project consists of three connected components:
 
 1. **HarmoICU:** a multi-database processing pipeline that harmonizes heterogeneous ICU records into a common event representation.
-2. **LICFM model and pretraining:** a dual-view encoder that models ICU records by event type and by event time, trained using a self-supervised observation-forecasting objective.
+2. **DeepEHR model and pretraining:** a dual-view encoder that models ICU records by event type and by event time, trained using a self-supervised observation-forecasting objective.
 3. **Downstream evaluation:** a unified patient-representation benchmark spanning clinical outcomes, disease phenotyping, and intervention-related prediction.
 
 The current HarmoICU dataset contains **420,830 ICU stays** from eight source databases, with approximately **348.7 million events** in the first 48 hours of ICU admission and 226 harmonized event types (107 observations, 97 medications, 16 discrete procedures, and 6 continuous interventions). The original source data are subject to their respective access conditions; this repository provides the processing and modeling code, not unrestricted copies of those clinical records.
@@ -40,7 +40,7 @@ The two branches capture complementary structures:
 - **Type-first view:** longitudinal changes within each clinical event type, followed by aggregation across event types.
 - **Time-first view:** clinical events within short time windows, followed by aggregation across time windows.
 
-The model produces a **768-dimensional patient representation** for downstream tasks. For implementation, training arguments, checkpoint management, and representation export, see **[LICFM/README.md](LICFM/README.md)**. 
+The model produces a **768-dimensional patient representation** for downstream tasks. For implementation, training arguments, checkpoint management, and representation export, see **[DeepEHR/README.md](DeepEHR/README.md)**. 
 
 ### Pretraining dynamics
 
@@ -48,7 +48,7 @@ The model produces a **768-dimensional patient representation** for downstream t
 
 ## Downstream benchmark results
 
-LICFM is systematically evaluated against three categories of baselines: deep learning models, clinical text-based models, and EHR foundation models, under a unified downstream evaluation framework.
+DeepEHR is systematically evaluated against three categories of baselines: deep learning models, clinical text-based models, and EHR foundation models, under a unified downstream evaluation framework.
 
 ### Clinical outcome prediction
 
@@ -70,38 +70,38 @@ LICFM is systematically evaluated against three categories of baselines: deep le
 <img width="1313" height="800" alt="image" src="https://github.com/user-attachments/assets/fc9c9cdb-c691-4cd1-bf9d-eb8e54ea269e" />
 
 
-For task definitions, data alignment, evaluation metrics, and executable downstream commands, see **[LICFM_test/README.md](LICFM_test/README.md)**.
+For task definitions, data alignment, evaluation metrics, and executable downstream commands, see **[DeepEHR_test/README.md](DeepEHR_test/README.md)**.
 
 ## Repository structure
 
 ```text
-LICFM/
+DeepEHR/
 ├── README.md                    # Project overview (this file)
 ├── requirements.txt             # Shared Python dependencies
 ├── figures/                     # Figures displayed in this README
 ├── HarmoICU/                    # Multi-database harmonization and dataset construction
 │   └── README.md
-├── LICFM/                     # LICFM model, pretraining and representation export
+├── DeepEHR/                     # DeepEHR model, pretraining and representation export
 │   └── README.md
-└── LICFM_test/                # Downstream training and evaluation
+└── DeepEHR_test/                # Downstream training and evaluation
     └── README.md
 ```
 
 | Component | What it provides | Detailed instructions |
 |:--|:--|:--|
 | **HarmoICU** | Source-database processing, clinical-event harmonization, label generation, and dataset packaging | [HarmoICU README](HarmoICU/README.md) |
-| **LICFM** | Model implementation, input conversion, self-supervised pretraining, and embedding export | [Model and pretraining README](LICFM/README.md) |
-| **LICFM_test** | Patient-level downstream prediction heads, metrics, evaluation and result checks | [Downstream evaluation README](LICFM_test/README.md) |
+| **DeepEHR** | Model implementation, input conversion, self-supervised pretraining, and embedding export | [Model and pretraining README](DeepEHR/README.md) |
+| **DeepEHR_test** | Patient-level downstream prediction heads, metrics, evaluation and result checks | [Downstream evaluation README](DeepEHR_test/README.md) |
 
 ## Quick start
 
 ### 1. Clone and prepare the environment
 
 ```bash
-git clone https://github.com/YXNTU/LICFM.git
-cd LICFM
-conda create -n licfm python=3.10 -y
-conda activate licfm
+git clone https://github.com/YXNTU/DeepEHR.git
+cd DeepEHR
+conda create -n DeepEHR python=3.10 -y
+conda activate DeepEHR
 pip install -r requirements.txt
 ```
 
@@ -111,13 +111,13 @@ pip install -r requirements.txt
 
 Obtain any required source-database credentials and source files through the original data providers. Follow the **[HarmoICU data preparation guide](HarmoICU/README.md)** to organize raw data, run Stage 1 processing, construct Stage 2 events and labels, and package the 48-hour model inputs.
 
-### 3. Pretrain LICFM and export patient representations
+### 3. Pretrain DeepEHR and export patient representations
 
-Follow **[LICFM/README.md](LICFM/README.md)** to convert the harmonized input into the model-specific representation, verify its dependencies, run pretraining, and export patient embeddings. 
+Follow **[DeepEHR/README.md](DeepEHR/README.md)** to convert the harmonized input into the model-specific representation, verify its dependencies, run pretraining, and export patient embeddings. 
 
 ### 4. Reproduce downstream evaluation
 
-Follow **[LICFM_test/README.md](LICFM_test/README.md)** to align exported embeddings by `SAMPLE_ID`, run the supported clinical task heads, and inspect saved predictions and metrics.
+Follow **[DeepEHR_test/README.md](DeepEHR_test/README.md)** to align exported embeddings by `SAMPLE_ID`, run the supported clinical task heads, and inspect saved predictions and metrics.
 
 ## Data Availability
 
@@ -131,7 +131,7 @@ Follow **[LICFM_test/README.md](LICFM_test/README.md)** to align exported embedd
 - **NWICU:** https://physionet.org/content/nwicu-northwestern-icu/0.1.0/
 
 
-**Pretrained Weights:** The pretrained LICFM model weights used in this study are available on [Hugging Face](https://huggingface.co/YXNTU/LICFM) .
+**Pretrained Weights:** The pretrained DeepEHR model weights used in this study are available on [Hugging Face](https://huggingface.co/YXNTU/DeepEHR) .
 
 ## Citation
 Coming soon.

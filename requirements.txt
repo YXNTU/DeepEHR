@@ -1,4 +1,4 @@
-# LICFM — shared Python requirements
+# DeepEHR — shared Python requirements
 # Applies to HarmoICU, CCMedFM, and CCMedFM_test.
 # Reference development environment: Python 3.10.20 (Windows).
 # These are direct dependencies; pip installs transitive dependencies automatically.
