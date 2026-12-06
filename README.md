@@ -25,7 +25,8 @@ The current HarmoICU dataset contains **420,830 ICU stays** from eight source da
 
 ## HarmoICU: harmonizing eight ICU databases
 
-<img width="1805" height="620" alt="image" src="https://github.com/user-attachments/assets/95a1ff72-45b6-4ff8-a7b7-5172d19701d5" />
+![Uploading 36211249-851c-47f7-a765-9f675424d170.png…]()
+
 
 The harmonized event categories are **OBS** (observations), **MED** (medication administrations), **PROC** (discrete procedures), and **CONT** (continuous treatments). For downstream prediction, the model uses events in the window **0 ≤ HOURS < 48**. 
 
