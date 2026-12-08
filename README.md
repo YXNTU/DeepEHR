@@ -1,6 +1,5 @@
 <div align="center">
 
-<img width="1254" height="1254" alt="DeepEHR_logo" src="https://github.com/user-attachments/assets/2ec32e15-0121-4f24-8b25-f35b910402dd" />
 # DeepEHR
 
 ### An EHR foundation model for clinical decision-making in intensive care
