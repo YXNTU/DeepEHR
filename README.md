@@ -152,7 +152,7 @@ If you find EHRStruct helpful in your research, please cite our paper:
       eprint={2612.09222},
       archivePrefix={arXiv},
       primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2612.09222}, 
+      url={https://arxiv.org/abs/2612.09222}
 }
 
 
