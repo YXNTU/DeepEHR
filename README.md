@@ -4,6 +4,7 @@
   <img width="650" alt="DeepEHR" src="https://github.com/user-attachments/assets/dcae4b40-643e-4267-8421-f6983413359c" />
 </p>
 
+### An EHR foundation model for clinical decision-making in intensive care
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv)](https://arxiv.org/abs/2612.09222)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-DeepEHR-FFD21E?logo=huggingface)](https://huggingface.co/YXNTU/DeepEHR)
