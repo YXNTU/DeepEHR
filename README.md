@@ -5,6 +5,10 @@
 </p>
 
 
+[![Paper](https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv)](https://arxiv.org/abs/2612.09222)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-DeepEHR-FFD21E?logo=huggingface)](https://huggingface.co/YXNTU/DeepEHR)
+[![GitHub Stars](https://img.shields.io/github/stars/YXNTU/DeepEHR?logo=github)](https://github.com/YXNTU/DeepEHR)
+
 [Overview](#overview) · [Framework](#framework) · [Results](#downstream-benchmark-results) · [Quick start](#quick-start) · [Repository structure](#repository-structure)
 
 </div>
