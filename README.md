@@ -141,6 +141,18 @@ Follow **[DeepEHR_test/README.md](DeepEHR_test/README.md)** to align exported em
 **Pretrained Weights:** The pretrained DeepEHR model weights used in this study are available on [Hugging Face](https://huggingface.co/YXNTU/DeepEHR) .
 
 ## Citation
-Coming soon.
+## Citation
+If you find EHRStruct helpful in your research, please cite our paper:
+
+```bibtex
+@misc{yang2026ehrfoundationmodelclinical,
+      title={An EHR foundation model for clinical decision-making in intensive care}, 
+      author={Xiao Yang and Xuejiao Zhao and Zhiqi Shen},
+      year={2026},
+      eprint={2612.09222},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.09222}, 
+}
 
 
