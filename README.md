@@ -142,7 +142,7 @@ Follow **[DeepEHR_test/README.md](DeepEHR_test/README.md)** to align exported em
 
 ## Citation
 ## Citation
-If you find EHRStruct helpful in your research, please cite our paper:
+If you find DeepEHR helpful in your research, please cite our paper:
 
 ```bibtex
 @misc{yang2026ehrfoundationmodelclinical,
