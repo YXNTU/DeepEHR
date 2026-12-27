@@ -28,8 +28,8 @@ The project consists of three connected components:
 
 ## HarmoICU: harmonizing eight ICU databases
 
-<!-- 插图 1/9 · Fig. 6a | HarmoICU 构建流程。仅裁取方法图上方的 a 面板，包含八个数据库、临床事件映射和标准化流程。 -->
-<!-- <img width="100%" alt="Clinical event mapping and standardization across eight EHR databases" src="figures/harmoicu.png" /> -->
+<img width="1988" height="304" alt="ddadc387-5c72-4364-965e-c53257ba448c" src="https://github.com/user-attachments/assets/02734967-7ffb-47dd-8180-13246aa37d13" />
+
 
 HarmoICU brings together 420,830 ICU stays and 348.7 million clinical events from MIMIC-III, MIMIC-IV, eICU, HiRID, SICdb, EHRSHOT, INSPIRE, and NWICU. The shared dictionary defines 226 clinical event types across four categories: 107 clinical observations (OBS), 97 medications (MED), 16 discrete procedures (PROC), and 6 continuous treatments (CONT).
 
@@ -39,8 +39,8 @@ For original data requirements, mapping policies, staged construction commands, 
 
 ## Framework
 
-<!-- 插图 2/9 · Fig. 6b–c | DeepEHR 双分支架构与自监督预训练。将方法图中部的 b 面板和下方的 c 面板合成一张图，去掉 a 面板。 -->
-<!-- <img width="100%" alt="DeepEHR event-type and time-window branches and probabilistic forecasting objective" src="figures/deepehr_framework.png" /> -->
+<img width="1269" height="418" alt="2832e3ab-ca66-4209-b178-c97f3044952f" src="https://github.com/user-attachments/assets/6a35aef0-5ca1-4380-84a6-a43e4d382b68" />
+
 
 The two branches capture complementary structures in the same ICU record:
 
@@ -55,8 +55,7 @@ For implementation, training arguments, checkpoint management, and representatio
 
 During self-supervised pretraining, DeepEHR encodes events before a randomly sampled cutoff. Given the type and time of a future observation, a three-component Gaussian mixture model predicts the distribution of its value. The training objective uses a censored negative log-likelihood and balances contributions across observation types and ICU stays.
 
-<!-- 插图 3/9 · Extended Data Fig. 3 | 自监督预训练曲线。保留预训练损失、学习率和临床观测预测误差三个面板。 -->
-<!-- <img width="100%" alt="Training and validation loss, learning rate, and observation forecasting error over 100 epochs" src="figures/pretraining_dynamics.png" /> -->
+<img width="1266" height="156" alt="e93c4e49-36f4-46aa-8d3b-28e269eeb8dc" src="https://github.com/user-attachments/assets/f6e79c4b-c97f-4c9e-8f68-6d4621e6a66f" />
 
 ## Downstream benchmark results
 
@@ -71,43 +70,38 @@ For all nine models, we froze the encoder and trained task-specific prediction h
 
 DeepEHR achieved the highest mean performance in all six clinical task settings. It achieved an AUROC of 86.62% for in-hospital mortality, a linearly weighted Cohen’s κ of 0.3846 for remaining ICU length of stay, and a macro-AUROC of 67.99% for time to ICU readmission. Macro-AUROC reached 87.25% across 42 disease phenotypes, 78.48% across 3 procedure types, and 79.67% across 86 medication classes.
 
-<!-- 插图 4/9 · Fig. 1 | 总体预测性能。放入九个模型在六类临床任务上的完整对比图。 -->
-<!-- <img width="100%" alt="Predictive performance of all nine models across six clinical task settings" src="figures/overall_performance.png" /> -->
+<img width="2092" height="1130" alt="97516ff0-ea19-4806-81c0-35c6062ec5aa" src="https://github.com/user-attachments/assets/647fb655-b32b-4cc9-a825-9000221fa322" />
+
 
 ### Performance on long clinical event sequences
 
 We ranked ICU stays by clinical event count and evaluated 37 overlapping windows. DeepEHR ranked first in every window for mortality, remaining ICU length of stay, and medication prediction. Among the 10% of stays with the most events, it ranked first in five of the six settings.
 
-<!-- 插图 5/9 · Fig. 2 | 不同临床事件数量下的预测性能。保留六个面板中各模型的滑动窗口曲线及下方的性能差值曲线。 -->
-<!-- <img width="100%" alt="Performance by event count and the difference between DeepEHR and the strongest baseline in each window" src="figures/performance_by_event_count.png" /> -->
+<img width="1211" height="1070" alt="a0c1b37e-5438-4be6-990f-962ca97fff0f" src="https://github.com/user-attachments/assets/11ac8e52-8fcb-4fd3-a2d2-87ef2b0b575f" />
 
 ### Performance under rapid physiological changes
 
 For each continuous observation type, we grouped ICU stays into five quintiles by the root mean square of successive differences (RMSSD) between consecutive hourly medians. Across the six settings, 27 distinct observation types met the inclusion criteria. After averaging over the eligible observation types in each setting, DeepEHR ranked first in all 30 comparisons, including all six settings in the quintile with the largest hourly changes.
 
-<!-- 插图 6/9 · Fig. 3 | 不同生理变化速度下的预测性能。使用 Q1 至 Q5 五等分的新版图，展示 DeepEHR 与各组最佳基线在六类任务上的表现。 -->
-<!-- <img width="100%" alt="Mean performance of DeepEHR and the strongest baseline across five quintiles of physiological change" src="figures/physiological_change.png" /> -->
+<img width="1203" height="843" alt="35cfdf5e-3b94-4776-9d8b-625e239799b6" src="https://github.com/user-attachments/assets/10eccfd6-2fbd-4daf-acac-4327d8e71a9c" />
 
 ### Deployment resource requirements
 
 DeepEHR used 5.45 million encoder parameters, compared with 108.31–149.01 million for the eight baselines. At the inference precision used for each model, DeepEHR occupied 10.42 MiB of GPU memory immediately after loading, compared with 359.54–564.77 MiB for the baselines.
 
-<!-- 插图 7/9 · Fig. 4 | 部署资源比较。保留编码器参数量和模型加载后 GPU 显存占用两个面板。 -->
-<!-- <img width="100%" alt="Encoder parameter counts and GPU memory usage after loading for all nine models" src="figures/deployment_resources.png" /> -->
+<img width="2064" height="851" alt="bee880c1-2107-4210-bd43-83f0c648ecee" src="https://github.com/user-attachments/assets/6ede2274-aca5-4405-aa88-90bf67b89466" />
 
 ### Performance with limited labels
 
 We trained prediction heads using 1%, 5%, 10%, 25%, and 50% of the labeled training pool shared by all nine models, averaging results over three random seeds. DeepEHR ranked first in 27 of 30 comparisons. With 10% of the labels, it outperformed every baseline trained with 50% of the labels for mortality, remaining ICU length of stay, ICU readmission, and disease phenotyping.
 
-<!-- 插图 8/9 · Fig. 5 | 有限标注数据下的预测性能。放入九个模型在五种标注比例和六类任务上的排名图。 -->
-<!-- <img width="100%" alt="Model rankings across five fractions of the common labeled training pool" src="figures/label_efficiency.png" /> -->
+<img width="1319" height="913" alt="4bfa95a2-1b5b-4182-93ce-629f974a575a" src="https://github.com/user-attachments/assets/41e62f5e-f248-481b-b7cd-c71e8db8375a" />
 
 ### ICU stay representation visualization
 
 Each point represents an ICU stay in a shared two-dimensional UMAP projection. Colors indicate the observed outcome class for mortality, remaining ICU length of stay, and readmission, or the prediction error for disease phenotyping, procedure prediction, and medication prediction.
 
-<!-- 插图 9/9 · Extended Data Fig. 1 | ICU 住院记录表示的 UMAP 可视化。保留按结局类别或预测误差着色的六个面板。 -->
-<!-- <img width="100%" alt="The same UMAP projection of DeepEHR representations colored by outcome class or prediction error" src="figures/representation.png" /> -->
+<img width="1823" height="1152" alt="48cd893a-22c1-4f2f-9e3b-6f6f075cd7c4" src="https://github.com/user-attachments/assets/3625202b-f023-4e03-a90c-4607e9f2c2d9" />
 
 For task definitions, data alignment, evaluation metrics, and executable downstream commands, see [DeepEHR_test/README.md](DeepEHR_test/README.md).
 
